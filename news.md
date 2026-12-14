@@ -5,30 +5,21 @@
 layout: page
 permalink: /news-media/
 title: Media Coverage
+kicker: Press archive
+subtitle: Selected coverage of research and fellowships.
 
 ---
-<style type="text/css">
-	.center {
-	  display: block;
-	  margin-left: auto;
-	  margin-right: auto;
-	  width: 70%;
-	}
-	img {
-  		border: 5px solid #555;
-	}
-</style>
-#### **Research on JoulesEye**
+## Research on JoulesEye
 Our research named, _**JoulesEye**_ was covered by [The Indian Express on 26th February 2024](https://indianexpress.com/article/cities/ahmedabad/research-scholar-at-iitgn-develops-device-to-overcome-fitness-monitoring-limitations-9180741/)
 <img  class="center" src="/images/media-news/jouleseye-news-1.jpg">
 
-#### **Research on SpiroMask**
+## Research on SpiroMask
 Our research named, _**SpiroMask**_ was covered comprehensively by [The Ahmedabad Mirror on 3rd November 2022](https://www.ahmedabadmirror.com/iit-gn-researchers-devise-mask-to-measure-lung-health/81846808.html)
 <img  class="center" src="/images/media-news/spiromask-news-1.jpeg">
 
 I have received both PMRF and Fulbright fellowships during my PhD tenure. I’m grateful to my supervisor, IIT Gandhinagar, my parents and all collaborators for these achievements.
 <br>
-### **Fulbright Nehru Fellowship**
+## Fulbright–Nehru Fellowship
 [The Education Time on 25 May 2022](https://www.educationtimes.com/article/scholarships/91766182/cross-domain-knowledge-helped-phd-student-get-fullbright-nehru-doctoral-research-fellowship)
 <img  class="center" src="/images/media-news/educationtimes-fulbright.png">
 
@@ -54,7 +45,7 @@ I have received both PMRF and Fulbright fellowships during my PhD tenure. I’m 
 <br>
 
 
-### **Prime Minister's Research Fellowship**
+## Prime Minister's Research Fellowship
 [The Indian Express on 29 October 2021](https://indianexpress.com/article/cities/ahmedabad/11-phd-scholars-of-iit-gandhinagar-selected-for-prime-ministers-research-fellows-7596158/)
 <img  class="center" src="/images/media-news/indian-express-pmrf.png">
 

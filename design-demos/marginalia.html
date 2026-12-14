@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marginalia — Rishiraj Adhikary</title><link rel="stylesheet" href="paper.css">
+  <style>
+    body { background: #f4f1e9; }
+    .leaf { width: min(1040px, calc(100% - 44px)); margin: 28px auto 70px; padding: 34px 50px 80px; background: #fffefa; box-shadow: 0 1px 8px rgba(40,35,25,.08); }
+    .folio { display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--hairline); }
+    header { display: grid; grid-template-columns: 180px 1fr; gap: 52px; padding: 70px 0 64px; }
+    .author-note { font: 12px/1.6 var(--sans); color: var(--quiet); }
+    h1 { max-width: 650px; margin: 0 0 20px; font-size: clamp(43px, 6.3vw, 70px); font-weight: normal; line-height: .98; letter-spacing: -.045em; }
+    .dek { max-width: 650px; font-size: 21px; line-height: 1.5; }
+    .row { display: grid; grid-template-columns: 180px 1fr; gap: 52px; padding: 34px 0; border-top: 1px solid var(--hairline); }
+    .margin { font: 12px/1.55 var(--sans); color: var(--quiet); }
+    .main h2 { margin: 0 0 18px; font-size: 25px; font-weight: normal; }
+    .main p { max-width: 680px; }
+    .citation { display: grid; grid-template-columns: 30px 1fr auto; gap: 12px; align-items: baseline; padding: 15px 0; border-top: 1px dotted var(--hairline); font-size: 16px; }
+    .citation:first-of-type { border-top-style: solid; }
+    .citation .year { font: 11px var(--sans); color: var(--quiet); }
+    .citation .num { font: 11px var(--mono); color: var(--quiet); }
+    .note { position: relative; padding-left: 22px; }
+    .note::before { content: "¶"; position: absolute; left: 0; color: #8c3c2e; }
+    @media (max-width: 720px) { .leaf { width: 100%; margin: 0; padding: 24px 22px 80px; box-shadow: none; } header, .row { grid-template-columns: 1fr; gap: 20px; } header { padding: 52px 0 46px; } .author-note br { display: none; } .citation { grid-template-columns: 24px 1fr; } .citation .year { grid-column: 2; } }
+  </style>
+</head>
+<body>
+  <main class="leaf">
+    <nav class="folio paper-nav"><span>RISHIRAJ ADHIKARY</span><span><a href="mailto:rishiraj.inbox@gmail.com">CORRESPONDENCE</a> &nbsp; <a href="../cv.pdf">CV</a></span></nav>
+    <header><aside class="author-note">Research Associate<br>Mobile Systems Research Lab<br>University of Cambridge<br><br>PhD, IIT Gandhinagar<br>2025</aside><div><h1>Notes on sensing, learning, and human health</h1><p class="dek">A concise account of my research programme, selected publications, and present questions.</p></div></header>
+    <section class="row"><aside class="margin">01 / Premise<br><br>Research statement</aside><div class="main"><h2>Making subtle phenomena measurable</h2><p>My research develops computational sensing systems for health outside clinical settings. I combine an understanding of physical signals with machine learning and embedded-system design, aiming to produce measurements that remain meaningful during ordinary activity.</p><p>The work to date spans respiration, lung function, thermal sensing, and energy expenditure. Across these applications, the central question remains the same: <em>what representation makes an elusive phenomenon learnable?</em></p></div></section>
+    <section class="row"><aside class="margin">02 / In progress<br><br>Not yet represented in the publication record</aside><div class="main"><h2>Present questions</h2><p class="note">I am currently studying deep-learning architectures for complex sensory signals. The emphasis is on representation, data efficiency, and robust inference from variable observations.</p><p>This phrasing deliberately identifies the intellectual direction without naming the sensing modality or presenting ongoing work as an established result.</p></div></section>
+    <section class="row"><aside class="margin">03 / Record<br><br><a href="../publications/">Complete bibliography →</a></aside><div class="main"><h2>Selected publications</h2>
+      <div class="citation"><span class="num">[1]</span><span><em>JoulesEye: Energy Expenditure Estimation and Respiration Sensing from Thermal Imagery While Exercising.</em> ACM IMWUT.</span><span class="year">2024</span></div>
+      <div class="citation"><span class="num">[2]</span><span><em>SpiroMask: Measuring Lung Function Using Consumer-Grade Masks.</em> ACM HEALTH.</span><span class="year">2023</span></div>
+      <div class="citation"><span class="num">[3]</span><span><em>Towards Continuous Respiration Rate Detection While Walking.</em> UbiComp/ISWC.</span><span class="year">2022</span></div>
+      <div class="citation"><span class="num">[4]</span><span><em>Do We Breathe the Same Air?</em> UbiComp/ISWC.</span><span class="year">2020</span></div>
+    </div></section>
+    <section class="row"><aside class="margin">04 / Recognition</aside><div class="main"><p>Fulbright–Nehru Fellowship · Prime Minister’s Research Fellowship · Gaetano Borriello Outstanding Student Award finalist · IIT Gandhinagar Commendation Medal for Outstanding Research.</p></div></section>
+  </main>
+  <nav class="paper-switcher" aria-label="Paper design demos"><a href="manuscript.html">Manuscript</a><a href="proceedings.html">Proceedings</a><a aria-current="page" href="marginalia.html">Marginalia</a></nav>
+</body></html>

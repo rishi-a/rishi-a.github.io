@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manuscript — Rishiraj Adhikary</title><link rel="stylesheet" href="paper.css">
+  <style>
+    .page { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 34px 0 100px; }
+    .topline { display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--ink); }
+    header { padding: 78px 0 52px; text-align: center; }
+    h1 { margin: 0 0 12px; font-size: clamp(40px, 7vw, 61px); font-weight: normal; line-height: 1.02; letter-spacing: -.035em; }
+    .affiliation { margin: 0 0 6px; }
+    .contact { font-size: 15px; }
+    .abstract { margin: 0 auto 56px; padding: 22px 28px; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); font-size: 16px; }
+    .abstract strong { font-variant: small-caps; font-weight: normal; letter-spacing: .08em; }
+    section { margin: 0 0 48px; }
+    h2 { margin: 0 0 14px; font-size: 22px; font-weight: normal; }
+    h2 .n { display: inline-block; width: 34px; }
+    .keywords { font-size: 15px; }
+    .pub { margin: 0 0 24px 34px; padding-left: 28px; text-indent: -28px; }
+    .pub-title { font-style: italic; }
+    .pub-links { font-family: var(--sans); font-size: 11px; text-transform: uppercase; }
+    .dated { display: grid; grid-template-columns: 96px 1fr; gap: 20px; padding: 9px 0; border-top: 1px solid var(--hairline); font-size: 16px; }
+    footer { padding-top: 14px; border-top: 1px solid var(--ink); font: 11px var(--sans); }
+    @media (max-width: 600px) { header { padding: 54px 0 42px; } .abstract { padding: 20px 0; } .dated { grid-template-columns: 70px 1fr; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <nav class="topline paper-nav"><span>R. ADHIKARY / ACADEMIC PROFILE</span><span><a href="../publications/">Publications</a> · <a href="../cv.pdf">CV</a></span></nav>
+    <header><h1>Rishiraj Adhikary</h1><p class="affiliation">Research Associate, University of Cambridge</p><p class="contact"><a href="mailto:rishiraj.inbox@gmail.com">rishiraj.inbox@gmail.com</a> · <a href="#">Google Scholar</a> · <a href="#">ORCID</a></p></header>
+    <div class="abstract"><p><strong>Abstract.</strong> I develop computational methods and sensing systems for measuring human health outside conventional clinical environments. My research combines signal processing, machine learning, and embedded systems. Current work examines deep-learning methods for complex sensory signals that are difficult to observe and interpret in everyday settings.</p><p class="keywords"><em>Keywords:</em> computational sensing; machine learning; ubiquitous computing; digital health</p></div>
+    <section><h2><span class="n">1.</span>Research statement</h2><p>My work asks how familiar devices and emerging sensors can make subtle physiological phenomena measurable. I have developed systems for respiration sensing, lung-function measurement, and energy-expenditure estimation. The broader aim is to move health assessment from occasional clinical measurement towards continuous, context-aware observation.</p><p>My current research extends this programme to less structured sensory data and the design of learning architectures suited to it. This work is ongoing; the publications below describe the established foundations of the programme.</p></section>
+    <section><h2><span class="n">2.</span>Selected publications</h2>
+      <p class="pub">[1] R. Adhikary, M. Sadeh, N. Batra, and M. Goel. <span class="pub-title">JoulesEye: Energy Expenditure Estimation and Respiration Sensing from Thermal Imagery While Exercising.</span> ACM IMWUT, 2024. <span class="pub-links"><a href="#">pdf</a> · <a href="#">doi</a></span></p>
+      <p class="pub">[2] R. Adhikary et al. <span class="pub-title">SpiroMask: Measuring Lung Function Using Consumer-Grade Masks.</span> ACM Transactions on Computing for Healthcare, 2023. <span class="pub-links"><a href="#">pdf</a> · <a href="#">doi</a></span></p>
+      <p class="pub">[3] R. Adhikary and N. Batra. <span class="pub-title">Do We Breathe the Same Air?</span> UbiComp/ISWC, 2020. <span class="pub-links"><a href="#">pdf</a> · <a href="#">video</a></span></p>
+    </section>
+    <section><h2><span class="n">3.</span>Recent notes</h2><div class="dated"><span class="muted">2026</span><span>Student Volunteer Chair, ACM MobiSys organising committee.</span></div><div class="dated"><span class="muted">Nov. 2025</span><span>Computer Science Seminar, Ashoka University.</span></div><div class="dated"><span class="muted">Jan. 2025</span><span>PhD in Computer Science, IIT Gandhinagar.</span></div></section>
+    <footer>Last revised October 2026 · Cambridge, United Kingdom</footer>
+  </main>
+  <nav class="paper-switcher" aria-label="Paper design demos"><a aria-current="page" href="manuscript.html">Manuscript</a><a href="proceedings.html">Proceedings</a><a href="marginalia.html">Marginalia</a></nav>
+</body></html>

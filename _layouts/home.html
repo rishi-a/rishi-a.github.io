@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="document-page">
+  <header class="document-title"><span class="document-kicker">Research notes</span><h1>{{ page.title | default: 'Notes' }}</h1><p>Occasional writing on sensing, machine learning, and computing.</p></header>
+  <ol class="notes-index">
+    {% for post in site.posts %}
+      <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b %Y' }}</time><div><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>{% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncatewords: 28 }}</p>{% endif %}</div></li>
+    {% endfor %}
+  </ol>
+  {{ content }}
+</article>
