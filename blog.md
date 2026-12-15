@@ -4,6 +4,6 @@
 
 layout: home
 permalink: /blog/
-title: Notes
+title: Blog
 
 ---
